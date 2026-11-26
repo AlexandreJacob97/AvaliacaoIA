@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4c430" />
+    <title>Jão Lanches - Cardápio Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Titan+One&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Jão Lanches, início">
+        <span class="brand-mark" aria-hidden="true"><span>J</span></span>
+        <span><strong>JÃO</strong><small>LANCHES</small></span>
+      </a>
+
+      <button class="cart-button" id="openCart" type="button" aria-label="Abrir carrinho">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.4 7H6M9 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+        <span>Carrinho</span>
+        <b id="cartCount">0</b>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">MUITO SABOR EM CADA MORDIDA</span>
+          <h1>Seu lanche favorito está aqui!</h1>
+          <p>Escolha seus produtos e monte seu pedido.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="burger-illustration">
+            <span class="bun-top"><i></i><i></i><i></i><i></i></span>
+            <span class="lettuce"></span>
+            <span class="cheese"></span>
+            <span class="patty"></span>
+            <span class="bun-bottom"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu" aria-labelledby="menuTitle">
+        <div class="section-heading">
+          <h2 id="menuTitle">Nosso Cardápio</h2>
+          <span id="productCount"></span>
+        </div>
+        <nav class="categories" id="categories" aria-label="Categorias do cardápio"></nav>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+    </main>
+
+    <div class="cart-overlay" id="cartOverlay" aria-hidden="true"></div>
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true" aria-labelledby="cartTitle">
+      <div class="cart-header">
+        <h2 id="cartTitle">Seu pedido</h2>
+        <button class="icon-button" id="closeCart" type="button" aria-label="Fechar carrinho">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+        <button class="checkout-button" id="checkout" type="button">Finalizar pedido</button>
+      </div>
+    </aside>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="confirmation" id="confirmation">
+      <button class="dialog-close icon-button" id="closeConfirmation" type="button" aria-label="Fechar">×</button>
+      <div class="confirmation-icon" aria-hidden="true">✓</div>
+      <h2>Pedido confirmado!</h2>
+      <p>Seu pedido foi recebido com sucesso.</p>
+      <div class="order-summary" id="orderSummary"></div>
+      <strong class="summary-total" id="summaryTotal"></strong>
+      <button class="checkout-button" id="backToMenu" type="button">Voltar ao cardápio</button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
