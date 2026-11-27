@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <defs>
+    <linearGradient id="fry" x2="0" y2="1"><stop stop-color="#ffe791"/><stop offset=".48" stop-color="#f4b83e"/><stop offset="1" stop-color="#bd681d"/></linearGradient>
+    <linearGradient id="box" x2="0" y2="1"><stop stop-color="#ef4b37"/><stop offset="1" stop-color="#a92124"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .12 0"/></filter>
+  </defs>
+  <rect width="640" height="440" fill="#eee5d7"/><circle cx="320" cy="205" r="204" fill="#faf5eb"/>
+  <ellipse cx="320" cy="355" rx="205" ry="38" fill="#573724" opacity=".22" filter="url(#shadow)"/>
+  <ellipse cx="320" cy="350" rx="220" ry="41" fill="#fffdf8"/><ellipse cx="320" cy="347" rx="184" ry="23" fill="#ede5d8"/>
+  <g stroke="#c77724" stroke-width="5">
+    <path d="M196 252 L190 109 Q192 88 209 87 Q226 88 227 109 L240 254Z" fill="url(#fry)" transform="rotate(-14 218 170)"/>
+    <path d="M243 246 L237 85 Q239 64 257 63 Q275 65 275 85 L283 249Z" fill="url(#fry)" transform="rotate(-7 260 160)"/>
+    <path d="M290 241 L287 74 Q288 52 307 51 Q326 52 326 74 L329 245Z" fill="url(#fry)"/>
+    <path d="M337 246 L343 78 Q345 57 363 59 Q382 61 380 82 L375 251Z" fill="url(#fry)" transform="rotate(6 360 160)"/>
+    <path d="M382 255 L399 103 Q402 81 420 84 Q438 87 435 108 L414 264Z" fill="url(#fry)" transform="rotate(13 414 175)"/>
+    <path d="M219 258 L215 130 Q216 112 233 111 Q249 112 250 131 L257 258Z" fill="url(#fry)" transform="rotate(-4 236 180)"/>
+    <path d="M363 252 L377 121 Q379 103 396 106 Q413 108 410 126 L395 260Z" fill="url(#fry)" transform="rotate(11 395 180)"/>
+  </g>
+  <path d="M174 203 Q320 231 466 203 L430 337 Q320 367 210 337Z" fill="url(#box)" stroke="#8f1b22" stroke-width="8"/>
+  <path d="M184 214 Q320 237 456 214 L447 246 Q320 270 193 246Z" fill="#fa6343" opacity=".9"/>
+  <path d="M276 267 Q320 250 364 267 L353 313 Q320 321 287 313Z" fill="#ffd45c"/>
+  <path d="M294 279 Q320 268 346 279 L340 291 Q320 297 300 291Z" fill="#b32626"/>
+  <g fill="#fff4d1"><circle cx="215" cy="231" r="4"/><circle cx="265" cy="242" r="3"/><circle cx="385" cy="235" r="4"/><circle cx="415" cy="220" r="3"/></g>
+  <rect width="640" height="440" filter="url(#grain)" opacity=".15"/>
+</svg>

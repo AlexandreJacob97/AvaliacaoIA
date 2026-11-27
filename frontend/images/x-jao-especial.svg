@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <defs>
+    <linearGradient id="bun" x2="0" y2="1"><stop stop-color="#f8cb78"/><stop offset=".58" stop-color="#d98735"/><stop offset="1" stop-color="#a84f20"/></linearGradient>
+    <linearGradient id="bunLight" x2="0" y2="1"><stop stop-color="#ffe4a0"/><stop offset="1" stop-color="#d58a38"/></linearGradient>
+    <linearGradient id="patty" x2="0" y2="1"><stop stop-color="#75412a"/><stop offset=".5" stop-color="#392118"/><stop offset="1" stop-color="#21130f"/></linearGradient>
+    <linearGradient id="cheese" x2="0" y2="1"><stop stop-color="#ffe36b"/><stop offset="1" stop-color="#e99a19"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .11 0"/></filter>
+  </defs>
+  <rect width="640" height="440" fill="#efe6d7"/>
+  <circle cx="320" cy="205" r="205" fill="#f8f2e9"/>
+  <ellipse cx="320" cy="354" rx="226" ry="38" fill="#4a2d1d" opacity=".24" filter="url(#shadow)"/>
+  <ellipse cx="320" cy="350" rx="235" ry="43" fill="#fffdf8"/>
+  <ellipse cx="320" cy="346" rx="202" ry="25" fill="#ede5d8"/>
+  <path d="M142 292 Q320 272 498 292 L484 332 Q320 358 156 332Z" fill="url(#bun)"/>
+  <path d="M126 270 Q320 244 514 270 Q510 304 478 311 L162 311 Q132 302 126 270Z" fill="url(#patty)"/>
+  <path d="M137 252 Q170 234 203 250 Q238 231 270 250 Q302 229 337 250 Q374 232 405 250 Q444 231 482 251 L496 270 Q463 285 430 270 Q395 289 363 270 Q328 288 294 269 Q259 287 225 269 Q191 286 158 268Z" fill="#68a23d"/>
+  <path d="M157 253 Q210 239 256 255 Q300 239 344 255 Q392 237 464 255 L455 282 Q421 295 392 278 Q357 298 326 279 Q291 298 260 278 Q224 297 196 278 Q175 282 157 270Z" fill="url(#cheese)"/>
+  <path d="M167 223 Q180 199 214 204 Q232 207 239 233 L232 255 L180 254Z" fill="#c94732" stroke="#a72f27" stroke-width="5"/>
+  <path d="M252 218 Q263 195 296 201 Q319 207 320 234 L309 256 L258 252Z" fill="#d84e37" stroke="#ae352a" stroke-width="5"/>
+  <path d="M350 220 Q360 194 393 201 Q416 207 417 235 L406 256 L354 252Z" fill="#ca4232" stroke="#a72f27" stroke-width="5"/>
+  <path d="M115 216 Q112 147 163 115 Q214 82 320 86 Q426 82 477 115 Q528 147 525 216 Q493 245 458 222 Q423 244 389 222 Q354 243 320 222 Q285 244 250 222 Q215 244 180 222 Q145 244 115 216Z" fill="url(#bunLight)" stroke="#b86929" stroke-width="8"/>
+  <path d="M130 207 Q320 229 510 207" fill="none" stroke="#efb85e" stroke-width="7" opacity=".7"/>
+  <g fill="#fff0c2" transform="rotate(-12 320 160)">
+    <ellipse cx="210" cy="143" rx="10" ry="4"/><ellipse cx="259" cy="121" rx="10" ry="4"/><ellipse cx="313" cy="139" rx="11" ry="4"/>
+    <ellipse cx="366" cy="116" rx="10" ry="4"/><ellipse cx="421" cy="143" rx="10" ry="4"/><ellipse cx="467" cy="165" rx="9" ry="4"/>
+    <ellipse cx="170" cy="177" rx="9" ry="4"/><ellipse cx="340" cy="178" rx="9" ry="4"/>
+  </g>
+  <rect width="640" height="440" filter="url(#grain)" opacity=".16"/>
+</svg>

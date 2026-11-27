@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <defs>
+    <linearGradient id="cup" x2="1"><stop stop-color="#a91d1d"/><stop offset=".22" stop-color="#eb3c2c"/><stop offset=".53" stop-color="#c82020"/><stop offset=".8" stop-color="#8f171b"/><stop offset="1" stop-color="#e45236"/></linearGradient>
+    <linearGradient id="cola" x2="0" y2="1"><stop stop-color="#9f3f1e"/><stop offset=".55" stop-color="#4c2017"/><stop offset="1" stop-color="#241512"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .08 0"/></filter>
+  </defs>
+  <rect width="640" height="440" fill="#eee5d8"/><circle cx="320" cy="205" r="204" fill="#faf5eb"/>
+  <ellipse cx="320" cy="359" rx="121" ry="23" fill="#543521" opacity=".25" filter="url(#shadow)"/>
+  <path d="M213 127 Q320 111 427 127 L402 345 Q320 366 238 345Z" fill="url(#cup)" stroke="#8a1b1b" stroke-width="8"/>
+  <ellipse cx="320" cy="127" rx="107" ry="23" fill="#f15a41" stroke="#921c20" stroke-width="8"/>
+  <ellipse cx="320" cy="133" rx="91" ry="15" fill="url(#cola)"/>
+  <path d="M280 115 L342 43 Q350 34 359 41 L368 48 L305 124Z" fill="#faf8ef" stroke="#ded7c9" stroke-width="5"/>
+  <g fill="#fff" opacity=".8"><path d="M270 124 l36 0 -7 33 -34 -3Z"/><path d="M330 121 l38 2 -8 34 -35 -3Z"/><path d="M300 138 l32 0 -6 33 -33 -2Z"/></g>
+  <path d="M239 151 Q252 158 262 152 L282 334 Q264 339 255 333Z" fill="#ffad7b" opacity=".42"/>
+  <path d="M393 156 Q405 152 414 151 L395 326 Q386 331 377 332Z" fill="#551818" opacity=".23"/>
+  <path d="M266 229 Q320 244 374 229 L369 281 Q320 294 271 281Z" fill="#f8d36a"/>
+  <text x="320" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#a3241d">GELADO</text>
+  <g fill="#fff" opacity=".65"><circle cx="254" cy="191" r="5"/><circle cx="386" cy="205" r="4"/><circle cx="277" cy="314" r="4"/><circle cx="374" cy="179" r="5"/></g>
+  <rect width="640" height="440" filter="url(#grain)" opacity=".12"/>
+</svg>

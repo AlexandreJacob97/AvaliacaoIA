@@ -1,5 +1,5 @@
 
-Tenho uma especificação de MVP de lista de tarefas.
+Tenho uma especificação de MVP de lanchonete.
 Transforme-a em um prompt para gerar somente o front-end no Lovable.
 Inclua: usuário, problema, fluxo, componentes, estados de interface,
 responsividade, acessibilidade e restrições do escopo.

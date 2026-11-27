@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <defs>
+    <linearGradient id="juice" x2="0" y2="1"><stop stop-color="#ffd94b"/><stop offset=".35" stop-color="#f2a31c"/><stop offset=".75" stop-color="#e77b13"/><stop offset="1" stop-color="#ba4e13"/></linearGradient>
+    <linearGradient id="glass" x2="1"><stop stop-color="#e9f4ed" stop-opacity=".55"/><stop offset=".2" stop-color="#fff" stop-opacity=".82"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset=".85" stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#c4ddd1" stop-opacity=".5"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .12 0"/></filter>
+  </defs>
+  <rect width="640" height="440" fill="#eee6d9"/><circle cx="320" cy="205" r="204" fill="#faf6ee"/>
+  <ellipse cx="320" cy="362" rx="108" ry="22" fill="#4d321f" opacity=".22" filter="url(#shadow)"/>
+  <path d="M235 118 Q320 128 405 118 L386 338 Q320 357 254 338Z" fill="url(#juice)"/>
+  <path d="M235 118 Q320 128 405 118 L386 338 Q320 357 254 338Z" fill="url(#glass)" stroke="#c5d6ca" stroke-width="8"/>
+  <ellipse cx="320" cy="119" rx="85" ry="19" fill="#fcfaf1" stroke="#c2d0c7" stroke-width="7"/>
+  <ellipse cx="320" cy="123" rx="72" ry="12" fill="#f7ad21"/>
+  <path d="M282 105 L352 37 Q359 31 366 38 L372 44 L300 118Z" fill="#f4f0e6" stroke="#ded8ca" stroke-width="5"/>
+  <path d="M255 161 Q266 167 274 160 L260 318 Q254 323 249 316Z" fill="#fff" opacity=".64"/>
+  <path d="M385 154 Q392 157 396 151 L383 306 Q379 313 375 311Z" fill="#b84e15" opacity=".2"/>
+  <circle cx="412" cy="288" r="47" fill="#f5a21c" stroke="#e27610" stroke-width="7"/>
+  <circle cx="412" cy="288" r="35" fill="#ffc847"/><path d="M412 255 L412 321 M379 272 L445 304 M379 304 L445 272" stroke="#fff1c2" stroke-width="5"/>
+  <circle cx="412" cy="288" r="9" fill="#fff0be"/>
+  <g fill="#ffe185" opacity=".78"><circle cx="286" cy="190" r="4"/><circle cx="343" cy="178" r="3"/><circle cx="320" cy="225" r="4"/><circle cx="359" cy="259" r="3"/></g>
+  <rect width="640" height="440" filter="url(#grain)" opacity=".14"/>
+</svg>
